@@ -181,8 +181,119 @@ h1, h2, h3 {
 }
 .strip span { white-space: nowrap; }
 
+/* ---------- Sections ---------- */
+.section { padding: 2.75rem 0; }
+.section h2 {
+  margin: 0 0 1.25rem;
+  font-size: clamp(1.6rem, 5vw, 2.2rem);
+}
+.section h3 {
+  margin: 2rem 0 0.5rem;
+  font-size: 1.3rem;
+}
+.section .wrap > :last-child { margin-bottom: 0; }
+.section p, .section li { max-width: 44rem; }
+
+/* How it works: numbered steps with a red-pencil circle (large mark). */
+.steps {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+  display: grid;
+  gap: 1.1rem;
+}
+.steps li {
+  position: relative;
+  padding-left: 3.25rem;
+  counter-increment: step;
+}
+.steps li::before {
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  top: -0.1rem;
+  width: 2.25rem;
+  height: 2.25rem;
+  border: 2px solid var(--red);
+  border-radius: 50%;
+  color: var(--ink);
+  font-weight: 700;
+  font-size: 1.15rem;
+  line-height: 2rem;
+  text-align: center;
+  background: var(--card);
+}
+.steps strong { color: var(--ink); }
+
+/* Rent vs. Own: boxed three-point treatment. */
+.own-rent { font-size: 1.2rem; font-weight: 600; }
+.own-box {
+  margin: 1.25rem 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 1rem;
+}
+.own-box li {
+  max-width: none;
+  padding: 1.1rem 1.25rem;
+  border: 1.5px solid var(--ink);
+  border-left: 6px solid var(--red);
+  border-radius: 6px;
+  background: var(--card);
+}
+.own-box strong { color: var(--ink); }
+
+.price-note {
+  margin: 0 0 1rem;
+  padding: 0.5rem 0.75rem;
+  border-left: 3px solid var(--ink);
+  background: rgba(251, 250, 247, 0.9);
+  font-size: 0.95rem;
+}
+.ticks, .addons { padding-left: 1.25rem; }
+.ticks li, .addons li { margin-bottom: 0.4rem; }
+.pages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+}
+.pages li {
+  padding: 0.25rem 0.7rem;
+  border: 1px solid rgba(30, 58, 95, 0.35);
+  border-radius: 999px;
+  background: var(--card);
+  font-size: 0.95rem;
+}
+
+.qa h3 { margin: 1.5rem 0 0.25rem; font-size: 1.15rem; }
+.qa h3:first-child { margin-top: 0; }
+.qa p { margin: 0; }
+
+.inquiry {
+  text-align: center;
+  background: rgba(251, 250, 247, 0.9);
+  border-top: 1px solid rgba(30, 58, 95, 0.18);
+}
+.inquiry p { margin-left: auto; margin-right: auto; }
+.privacy { font-size: 0.95rem; }
+
+.site-footer {
+  padding: 1.5rem 0;
+  border-top: 1px solid rgba(30, 58, 95, 0.18);
+  font-size: 0.95rem;
+  text-align: center;
+}
+.site-footer p { margin: 0; overflow-wrap: anywhere; }
+
 @media (min-width: 48rem) {
   .logo { width: 13rem; }
+  .section { padding: 3.5rem 0; }
+  .own-box { grid-template-columns: repeat(3, 1fr); }
   .hero { padding: 3.5rem 0 3rem; }
   .hero-grid {
     grid-template-columns: 3fr 2fr;
