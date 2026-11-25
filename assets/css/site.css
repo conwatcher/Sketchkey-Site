@@ -76,6 +76,122 @@ a { color: var(--ink); }
 
 main:focus { outline: none; }
 
+img { max-width: 100%; height: auto; display: block; }
+
+h1, h2, h3 {
+  color: var(--ink);
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+.wrap {
+  width: 100%;
+  max-width: 68rem;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* Visible blank that needs Patrick: small amber chip. */
+.marker {
+  display: inline-block;
+  padding: 0.1rem 0.45rem;
+  border: 1px dashed #B07D00;
+  border-radius: 3px;
+  background: var(--amber-bg);
+  color: var(--amber-ink);
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+/* Red-pencil button: the only place red sits behind text (large, bold). */
+.button {
+  display: inline-block;
+  padding: 0.8rem 1.4rem;
+  border-radius: 6px;
+  background: var(--red);
+  color: #fff;
+  font-size: 1.15rem;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 2px 0 #8E2A20;
+}
+.button:hover { background: #A93226; }
+.button:focus-visible { outline-color: var(--ink); }
+
+/* ---------- Header ---------- */
+.site-header {
+  background: rgba(245, 243, 238, 0.92);
+  border-bottom: 1px solid rgba(30, 58, 95, 0.18);
+}
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+.logo { width: 11rem; }
+.jump ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.jump a {
+  display: inline-block;
+  padding: 0.35rem 0;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+.jump a:hover { text-decoration: underline; }
+
+/* ---------- Hero ---------- */
+.hero { padding: 2rem 0 1.5rem; }
+.hero-grid { display: grid; gap: 2rem; }
+.hero h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(2rem, 7vw, 3.25rem);
+  letter-spacing: -0.01em;
+}
+.lede { font-size: 1.2rem; margin: 0 0 1.5rem; }
+.hero-card {
+  margin: 0 auto;
+  max-width: 17rem;
+  padding: 0.75rem;
+  border: 1.5px solid var(--ink);
+  border-radius: 6px;
+  background: var(--card);
+}
+
+.strip {
+  margin: 0;
+  padding: 0.9rem 1rem;
+  border-top: 1px solid rgba(30, 58, 95, 0.18);
+  border-bottom: 1px solid rgba(30, 58, 95, 0.18);
+  background: rgba(251, 250, 247, 0.85);
+  color: var(--ink);
+  font-weight: 700;
+  text-align: center;
+}
+.strip span { white-space: nowrap; }
+
+@media (min-width: 48rem) {
+  .logo { width: 13rem; }
+  .hero { padding: 3.5rem 0 3rem; }
+  .hero-grid {
+    grid-template-columns: 3fr 2fr;
+    align-items: center;
+    gap: 3rem;
+  }
+  .hero-card { max-width: 24rem; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation: none !important;
