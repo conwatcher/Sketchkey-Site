@@ -28,6 +28,7 @@ Note: the examples section holds two demo cards now. When a pilot card is added,
 - "GitHub" is removed from the landing page only (Nov 25, Patrick's decision): the page says "your repository". Client guides and Business-Docs are exempt and still name GitHub. The demo URL (`conwatcher.github.io`) stays.
 - The add-ons section opens with the approved Nov 25 paragraph: no accounts needed to start; I recommend a service, say what it currently costs, help set up the account in the client's name and connect it. That paragraph names no vendor. (The Analytics bullet below it still says "Google Analytics" and "Meta Pixel", as in the copy doc.)
 - Both inquiry buttons open the form in a new tab, with a screen-reader-only "(opens in a new tab)" note.
+- The Examples intro (approved Nov 25) says the demo is not a preview of the client's site; the layout freedom it describes ("you decide which pages… and where it sits") is limited to what the base site can do, and anything beyond that (custom layouts) is quoted.
 - Font: Source Sans 3 (SIL Open Font License 1.1) from `@fontsource/source-sans-3` 5.3.1, latin subset, weights 400/600/700.
 
 ## How to deploy later
