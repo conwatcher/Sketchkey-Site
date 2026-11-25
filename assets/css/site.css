@@ -169,6 +169,8 @@ h1, h2, h3 {
   background: var(--card);
 }
 
+/* Ownership strip: a four-item list. Phones: 2x2 grid, no dividers.
+   From 48rem: four even columns across the full width, thin ink dividers. */
 .strip {
   margin: 0;
   padding: 0.9rem 1rem;
@@ -178,8 +180,12 @@ h1, h2, h3 {
   color: var(--ink);
   font-weight: 700;
   text-align: center;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5rem 1.5rem;
 }
-.strip span { white-space: nowrap; }
+.strip li { white-space: nowrap; }
 
 /* ---------- Sections ---------- */
 .section { padding: 2.75rem 0; }
@@ -340,6 +346,13 @@ h1, h2, h3 {
   .logo { width: 13rem; }
   .section { padding: 3.5rem 0; }
   .own-box { grid-template-columns: repeat(3, 1fr); }
+  .strip {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    padding: 1rem 0;
+  }
+  .strip li { padding: 0.2rem 2rem; }
+  .strip li + li { border-left: 1px solid var(--ink); }
   .shots {
     grid-template-columns: 2.6fr 1fr;
     align-items: start;
