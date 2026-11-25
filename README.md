@@ -6,12 +6,25 @@ This folder is **not** inside the CraftBeacon repo. Do not copy it there until t
 
 ## Open markers
 
-Amber `[ markers ]` are visible blanks that need Patrick. `<!-- MARKER: ... -->` comments are hidden slots. None should survive to publishing.
+Amber `[ markers ]` are visible blanks that need Patrick. `<!-- MARKER: ... -->` comments are hidden slots (not rendered). None should survive to publishing.
 
 | Where | Marker | What it needs |
 | --- | --- | --- |
+| Hero, under the button | `[ availability line, hand-edited ]` (visible) | Patrick's own wording, e.g. "Next opening: March". Never invented. |
+| Examples section | `<!-- MARKER: pilot card 1 (JMCook) ... -->` (hidden) | Her site launched and her written yes to display it. Max two cards in the section. |
+| Examples section | `<!-- MARKER: pilot card 2 (Julie Tan) ... -->` (hidden) | Same. |
+| Examples section | Demo link points at `https://conwatcher.github.io/AuthorDemo/` | Swap to `demo/` when the demo is copied in after the gate. |
+| Footer | "Last updated November 25, 2026" | Update the date on each publish. |
+
+Note: the examples section holds two demo cards now. When a pilot card is added, a demo card must come out (two cards at most, no third).
 
 ## Assumptions
+
+- Prices come from `FWB-Base-Price-Model.md` as corrected by the Nov 25 handoff, and every figure is labelled "starting at". The Care Year sentence says "starts at $125" rather than "is $125" for that reason.
+- The mascot source was already 784 px wide, so it was not resized (no upscaling). Quality 78 (not 82) brought it to 141 KB, under the 150 KB target.
+- The logo SVG is used as supplied, except its embedded C2PA `<metadata>` block was removed so the metadata scan is clean. The drawing paths are byte-identical.
+- Screenshot cards show the AuthorDemo home page (desktop, 1280 px) and the "The Unraveling of August Finch" book page (phone, 375 px). Each callout was checked against the demo's HTML and CSS.
+- Font: Source Sans 3 (SIL Open Font License 1.1) from `@fontsource/source-sans-3` 5.3.1, latin subset, weights 400/600/700.
 
 ## How to deploy later
 

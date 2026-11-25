@@ -270,6 +270,52 @@ h1, h2, h3 {
   font-size: 0.95rem;
 }
 
+/* Examples: annotated screenshots of the demo site. */
+.shots {
+  display: grid;
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+.shot { margin: 0; }
+.shot--tall { max-width: 20rem; }
+.shot-frame {
+  position: relative;
+  padding: 0.5rem;
+  border: 1.5px solid var(--ink);
+  border-radius: 6px;
+  background: var(--card);
+}
+.shot-marks {
+  position: absolute;
+  inset: 0.5rem;
+  width: calc(100% - 1rem);
+  height: calc(100% - 1rem);
+  overflow: visible;
+}
+.pencil {
+  fill: none;
+  stroke: var(--red);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.pencil--light { opacity: 0.55; }
+.badge circle { fill: var(--card); stroke: var(--red); stroke-width: 4; }
+.badge text {
+  fill: var(--graphite);
+  font-family: var(--font);
+  font-weight: 700;
+  font-size: 40px;
+  text-anchor: middle;
+  dominant-baseline: central;
+}
+.shot-title {
+  margin: 0.75rem 0 0.25rem;
+  color: var(--ink);
+  font-weight: 700;
+}
+.callouts { margin: 0; padding-left: 1.5rem; }
+.callouts li { margin-bottom: 0.2rem; }
+
 .qa h3 { margin: 1.5rem 0 0.25rem; font-size: 1.15rem; }
 .qa h3:first-child { margin-top: 0; }
 .qa p { margin: 0; }
@@ -294,6 +340,12 @@ h1, h2, h3 {
   .logo { width: 13rem; }
   .section { padding: 3.5rem 0; }
   .own-box { grid-template-columns: repeat(3, 1fr); }
+  .shots {
+    grid-template-columns: 2.6fr 1fr;
+    align-items: start;
+    gap: 2.5rem;
+  }
+  .shot--tall { max-width: none; }
   .hero { padding: 3.5rem 0 3rem; }
   .hero-grid {
     grid-template-columns: 3fr 2fr;
