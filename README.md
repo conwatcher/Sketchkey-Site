@@ -24,6 +24,10 @@ Note: the examples section holds two demo cards now. When a pilot card is added,
 - The mascot source was already 784 px wide, so it was not resized (no upscaling). Quality 78 (not 82) brought it to 141 KB, under the 150 KB target.
 - The logo SVG is used as supplied, except its embedded C2PA `<metadata>` block was removed so the metadata scan is clean. The drawing paths are byte-identical.
 - Screenshot cards show the AuthorDemo home page (desktop, 1280 px) and the "The Unraveling of August Finch" book page (phone, 375 px). Each callout was checked against the demo's HTML and CSS.
+- The demo's notice bar is visible in card 1 but deliberately not annotated (Nov 25): it is a demo-only feature clients would not get. Its callout was replaced by the author's name and tagline (demo `index.html` `.hero__name` / `.hero__tagline`).
+- "GitHub" is removed from the landing page only (Nov 25, Patrick's decision): the page says "your repository". Client guides and Business-Docs are exempt and still name GitHub. The demo URL (`conwatcher.github.io`) stays.
+- The add-ons section opens with the approved Nov 25 paragraph: no accounts needed to start; I recommend a service, say what it currently costs, help set up the account in the client's name and connect it. That paragraph names no vendor. (The Analytics bullet below it still says "Google Analytics" and "Meta Pixel", as in the copy doc.)
+- Both inquiry buttons open the form in a new tab, with a screen-reader-only "(opens in a new tab)" note.
 - Font: Source Sans 3 (SIL Open Font License 1.1) from `@fontsource/source-sans-3` 5.3.1, latin subset, weights 400/600/700.
 
 ## How to deploy later
