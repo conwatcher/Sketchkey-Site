@@ -2,7 +2,7 @@
 
 One static page: `index.html` plus `assets/`. Plain HTML and CSS, no JavaScript, no third-party loads. The page carries `noindex, nofollow` and there is no sitemap.
 
-This folder is **not** inside the CraftBeacon repo. Do not copy it there until the publish gate opens.
+This folder is the source. A copy went live unlisted (noindex, no links) at `thecraftbeacon.com/sketchkey/` on Dec 2, 2026 as a one-off for Stripe verification (see FWB-DecisionsLog). The public gate itself is unchanged: do not link it, add it to the sitemap or remove noindex until the gate opens.
 
 ## Open markers
 
@@ -10,7 +10,7 @@ Amber `[ markers ]` are visible blanks that need Patrick. `<!-- MARKER: ... -->`
 
 | Where | Marker | What it needs |
 | --- | --- | --- |
-| Hero, under the button | `[ availability line, hand-edited ]` (visible) | Patrick's own wording, e.g. "Next opening: March". Never invented. |
+| Hero, under the button | "Next opening coming soon." (Patrick's wording, Dec 2) | Replace with a real opening line once the JMCook date is known. Never invented. |
 | Examples section | `<!-- MARKER: pilot card 1 (JMCook) ... -->` (hidden) | Her site launched and her written yes to display it. Max two cards in the section. |
 | Examples section | `<!-- MARKER: pilot card 2 (Julie Tan) ... -->` (hidden) | Same. |
 | Examples section | Demo link points at `https://conwatcher.github.io/AuthorDemo/` | Swap to `demo/` when the demo is copied in after the gate. |
